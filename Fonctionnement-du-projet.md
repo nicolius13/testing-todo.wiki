@@ -7,10 +7,21 @@ Pour ajouter un todo il suffit d'écrire le todo voulu dans le champ '_What need
 
 ## Filtrer les todos
 
-### * Voir les todos achevés
+### 1. Voir tous les todos achevés
 
-Cliquer sur 'Completed'
+Cliquer sur '_Completed_'
 [[images/completed.png]]
+
+### 2. Voir tous les todos actifs
+
+cliquer sur '_Active_'
+[[images/active.png]]
+
+
+### 2. Voir tous les todos
+
+cliquer sur '_All_'
+[[images/active.png]]
 
 ## Supprimer un todo
 
