@@ -305,7 +305,7 @@ Définit le template d'affichage par défaut des todos
 
 ### - show(data)
 
-Crée un élément HTML <li> et le retourne pour le placer dans l'application. Utilise les clés de _data_ pour remplacer les valeurs voulue dnas le template de base
+Crée un élément HTML `<li>` et le retourne pour le placer dans l'application. Utilise les clés de _data_ pour remplacer les valeurs voulue dnas le template de base
 
 > - Arguments
 >   - data:
