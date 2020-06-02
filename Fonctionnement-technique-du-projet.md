@@ -3,9 +3,9 @@
 - [ Helper.js](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#helperjs)
   - [qs](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--qsselector-scope)
   - [qsa](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--qsaselector-scope)
-  - [$on](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--ontarget-type-callback-usecapture)
-  - [$delegate](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--delegatetarget-selector-type-handler)
-  - [$parent](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--parentelement-tagname)
+  - [\$on](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--ontarget-type-callback-usecapture)
+  - [\$delegate](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--delegatetarget-selector-type-handler)
+  - [\$parent](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--parentelement-tagname)
 
 ## Helper.js
 
@@ -84,3 +84,26 @@ Retourne le parent de l'_element_ avec le _tagName_ donné
 >   - tagName:
 >     - tag de l'élement recherché
 >     - type : String
+
+## App.js
+
+Fichier initiant la todo list en elle-même ('_todos-vanillajs_') et attachant la fonction _setView_ aux événement _'load'_ et _'hashchange'_
+
+### - Todo(name)
+
+Initie une nouvelle todo list ayant comme nom _name_. Initie :
+
+- storage
+- model
+- template
+- view
+- controller
+
+> - Arguments
+>   - name:
+>     - Nom de la todo list
+>     - type : String
+
+### setView()
+
+Appel la fonction controller.setView()
