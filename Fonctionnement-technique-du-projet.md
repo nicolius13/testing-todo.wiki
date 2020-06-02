@@ -14,6 +14,7 @@
   - [setView](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#setview)
 
 - [ store.js](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#storejs)
+
   - [Store](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--storename-callback)
   - [find](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--findquery-callback)
   - [findAll](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--findallcallback)
@@ -22,6 +23,7 @@
   - [drop](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--removeid-callback)
 
 - [ model.js](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#modeljs)
+
   - [Model](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--modelstorage)
   - [create](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--createtitle-callback)
   - [read](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--readquery-callback)
@@ -329,3 +331,156 @@ retourne la mise à jour du text dans le bouton '_Clear completed_'
 >   - completedTodos:
 >     - Nombre de todos actifs
 >     - type : Number
+
+## view.js
+
+Fichier gérant l'affichage du DOM. Il y a 2 point d'entré bind() et render(), qui, respectivement vont gérer les événements et le rendu de l'application
+
+### - View(template)
+
+Crée une instance de view et lie le template
+
+> - Arguments
+>   - template:
+>     - Référence au template
+>     - type : Object
+
+### - render(viewCmd, parameter)
+
+Point d'entré permettant le rendu de l'application
+
+- _viewCmd_ :
+  - 'showEntries' : appelle template.show()
+  - 'removeItem' : appelle \_removeItem()
+  - 'updateElementCount' : appelle template.itemCounter()
+  - 'clearCompletedButton' : appelle \_clearCompletedButton()
+  - 'contentBlockVisibility' : affiche ou rend invisible le footer de la todo list
+  - 'toggleAll' : complete tous les todos
+  - 'setFilter' : appelle \_setFilter()
+  - 'clearNewTodo' : enlève le texte dans l'input après l'ajout d'un todo
+  - 'elementComplete' : appelle \_elementComplete()
+  - 'editItem' : appelle \_editItem()
+  - 'editItemDone' : appelle \_editItemDone()
+
+> - Arguments
+>   - viewCmd:
+>     - Fonction à appeler
+>     - type : String
+>   - parameter:
+>     - Paramètre à passer à la fonction appelée
+>     - type : Object | String
+
+### - \_removeItem(id)
+
+Supprime l'élément du DOM ayant l'_id_
+
+> - Arguments
+>   - id:
+>     - Id de l'élément à supprimer
+>     - type : String
+
+### - \_clearCompletedButton(completedCount, visible)
+
+Affiche ou cache le boouton '_Clear completed_'
+
+> - Arguments
+>   - completedCount:
+>     - Nombre de todos completés
+>     - type : Number
+>   - completedCount:
+>     - Bouton visible ou pas
+>     - type : Boolean
+
+### - \_setFilter(currentPage)
+
+Filtre les todos en fonction de la _currentPage_
+
+> - Arguments
+>   - currentPage:
+>     - Hash de la page afichée
+>     - type : String
+
+### - \_elementComplete(id, completed)
+
+Ajoute, ou supprime si présente, la classe _completed_ au todo ayant l'_id_
+
+> - Arguments
+>   - id:
+>     - Id du todo ciblé
+>     - type : String
+>   - completed:
+>     - Todo fini ou non
+>     - type : Boolean
+
+### - \_editItem(id, title)
+
+Ajoute un input pour permetre la mise à jour du todo ayant l'_id_
+
+> - Arguments
+>   - id:
+>     - Id du todo ciblé
+>     - type : String
+>   - title:
+>     - Titre de base du todo avant modification
+>     - type : String
+
+### - \_editItemDone(id, title)
+
+Supprime l'input de mise à jour du todo ayant l'_id_
+
+> - Arguments
+>   - id:
+>     - Id du todo ciblé
+>     - type : String
+>   - title:
+>     - Titre de base du todo après modification
+>     - type : String
+
+### - bind(event, handler)
+
+Point d'entré permetant l'attachemant d'écouteurs d'événement
+
+- _event_
+  - 'newTodo'
+  - 'removeCompleted'
+  - 'toggleAll'
+  - 'itemEdit'
+  - 'itemRemove'
+  - 'itemToggle'
+  - 'itemEditDone'
+  - 'itemEditCancel'
+
+> - Arguments
+>   - event:
+>     - Evenement sélectionné
+>     - type : String
+>   - handler:
+>     - Fonction gérant l'événement
+>     - type : Function
+
+### - \_itemId(element)
+
+Retourne l'id de l'_element_
+
+> - Arguments
+>   - element:
+>     - Element ciblé
+>     - type : Element
+
+### - \_bindItemEditDone(handler)
+
+Définit l'_handler_ après l'édition d'un todo
+
+> - Arguments
+>   - handler:
+>     - Fonction gérant la fin d'édition de todos
+>     - type : Function
+
+### - \_bindItemEditCancel(handler)
+
+Définit l'_handler_ après l'annulation d'édition d'un todo
+
+> - Arguments
+>   - handler:
+>     - Fonction gérant l'annulation d'édition de todos
+>     - type : Function
