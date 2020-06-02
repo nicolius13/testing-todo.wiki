@@ -1,0 +1,1 @@
+# Fonctionnement technique du projet
