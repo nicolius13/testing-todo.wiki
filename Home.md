@@ -7,3 +7,4 @@
 3. [Audit de performance](https://github.com/nicolius13/testing-todo/wiki/Audit-de-performance)
 
 
+[[images/accueil.png]]
