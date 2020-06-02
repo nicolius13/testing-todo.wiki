@@ -12,6 +12,14 @@
   - [Todo](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--todoname)
   - [setView](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#setview)
 
+- [ store.js](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#storejs)
+  - [Store](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--storename-callback)
+  - [find](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--findquery-callback)
+  - [findAll](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--findallcallback)
+  - [save](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--saveupdatedata-callback-id)
+  - [remove](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--removeid-callback)
+  - [drop](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--removeid-callback)
+
 ## helper.js
 
 Fichier contenant des aides utilisées a travers toute l'application
