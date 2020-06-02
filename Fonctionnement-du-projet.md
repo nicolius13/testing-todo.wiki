@@ -5,6 +5,14 @@
 Taper le todo voulu dans le champ '_What needs to be done?_'
 [[images/add.png]]
 
+## Compléter un todo
+Cliquer sur 'le cercle' devant le todo que vous voulez completer
+[[images/complete.png]]
+
+## Compléter tous les todos
+Cliquer sur le bouton '_toggleAll_'
+[[images/toggleAll.png]]
+
 ## Filtrer les todos
 
 ### 1. Voir tous les todos achevés
@@ -34,3 +42,8 @@ Double cliquer sur le todo que vous voulez modifier.
 
 Cliquer sur la croix qui apparaît quand la souris est sur le todo que vous voulez supprimer
 [[images/deleteTodo.png]]
+
+## Supprimer tous les todos complétés 
+
+Cliquer sur '_Clear Completed_'
+[[images/clearCompleted.png]]
