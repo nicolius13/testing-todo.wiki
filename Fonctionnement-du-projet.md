@@ -10,7 +10,7 @@ Cliquer sur 'le cercle' devant le todo que vous voulez completer
 [[images/complete.png]]
 
 ## Compléter tous les todos
-Cliquer sur le bouton '_toggleAll_'
+Cliquer sur le bouton '_toggleAll_'. Cliquer une nouvelle fois pour remettre tous les todos actifs
 [[images/toggleAll.png]]
 
 ## Filtrer les todos
