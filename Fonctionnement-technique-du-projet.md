@@ -1,6 +1,7 @@
 ## Sommaire
 
 - [ helper.js](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#helperjs)
+
   - [qs](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--qsselector-scope)
   - [qsa](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--qsaselector-scope)
   - [\$on](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--ontarget-type-callback-usecapture)
@@ -111,3 +112,76 @@ Initie une nouvelle todo list ayant comme nom _name_. Initie :
 ### setView()
 
 Appel la fonction controller.setView()
+
+## store.js
+
+Fichier gérant la sauvegarde des todos
+
+### - Store(name, callback)
+
+Crée un nouveau stockage si il n'y en a pas d'existant
+
+> - Arguments
+>   - name:
+>     - Nom de la DB utilisé
+>     - type : String
+>   - callback:
+>     - Fonction à lancer lorsque la création du stockage est finie
+>     - type : Function
+
+### - find(query, callback)
+
+Trouve un objet dans la 'DB'
+
+> - Arguments
+>   - query:
+>     - La requète a comparer
+>     - type : Object
+>   - callback:
+>     - Fonction à lancer quand la recherche est finie
+>     - type : Function
+
+### - findAll(callback)
+
+Trouve tous les objets dans la 'DB'
+
+> - Arguments
+>   - callback:
+>     - Fonction à lancer quand la recherche est finie
+>     - type : Function
+
+### - save(updateData, callback, id)
+
+Sauvegarde l'_updateData_ dans la 'DB', si non existant crée un nouvel objet. Sinon met à jour l'objet
+
+> - Arguments
+>   - updateData:
+>     - Data à sauvegarder
+>     - type : Function
+>   - callback:
+>     - Fonction à lancer quand la sauvegarde est finie
+>     - type : Function
+>   - id:
+>     - Id de l'objet à modifier
+>     - type : String
+
+### - remove(id, callback)
+
+Supprime l'objet ayant l'_id_ de la 'DB'
+
+> - Arguments
+>   - id:
+>     - Id de l'objet à supprimer
+>     - type : String
+>   - callback:
+>     - Fonction à lancer quand la suppression est finie
+>     - type : Function
+
+### - drop(callback)
+
+Supprime la 'DB' entière
+
+> - Arguments
+>   - callback:
+>     - Fonction à lancer quand la suppression est finie
+>     - type : Function
