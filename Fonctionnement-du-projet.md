@@ -2,7 +2,7 @@
 
 ## Ajouter un todo
 
-Pour ajouter un todo il suffit d'écrire le todo voulu dans le champ '_What needs to be done?_'
+Taper le todo voulu dans le champ '_What needs to be done?_'
 [[images/add.png]]
 
 ## Filtrer les todos
@@ -18,14 +18,19 @@ cliquer sur '_Active_'
 [[images/active.png]]
 
 
-### 2. Voir tous les todos
+### 3. Voir tous les todos
 
 cliquer sur '_All_'
-[[images/active.png]]
+[[images/all.png]]
+
+## Modifier un todo
+
+Double cliquer sur le todo que vous voulez modifier.
+Pour accepter la modification appuyer sur la touche _enter_
+Pour annuler la modification appuyer sur la touche _esc_
+[[images/edit.png]]
 
 ## Supprimer un todo
 
-Pour supprimer un todo cliquer sur la croix qui apparaît quand la souris est sur le todo que vous voulez supprimer
+Cliquer sur la croix qui apparaît quand la souris est sur le todo que vous voulez supprimer
 [[images/deleteTodo.png]]
-
-##
