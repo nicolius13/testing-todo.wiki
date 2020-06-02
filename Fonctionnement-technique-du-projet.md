@@ -364,17 +364,17 @@ Crée une instance de view et lie le template
 Point d'entré permettant le rendu de l'application
 
 - _viewCmd_ :
-  - 'showEntries' : appelle template.show()
-  - 'removeItem' : appelle \_removeItem()
-  - 'updateElementCount' : appelle template.itemCounter()
-  - 'clearCompletedButton' : appelle \_clearCompletedButton()
+  - 'showEntries' : appelle [template.show()](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--showdata)
+  - 'removeItem' : appelle [_removeItem()](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--_removeitemid)
+  - 'updateElementCount' : appelle [template.itemCounter()](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--itemcounteractivetodos)
+  - 'clearCompletedButton' : appelle [_clearCompletedButton()](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--_clearcompletedbuttoncompletedcount-visible)
   - 'contentBlockVisibility' : affiche ou rend invisible le footer de la todo list
   - 'toggleAll' : complete tous les todos
-  - 'setFilter' : appelle \_setFilter()
+  - 'setFilter' : appelle [_setFilter()](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--_setfiltercurrentpage)
   - 'clearNewTodo' : enlève le texte dans l'input après l'ajout d'un todo
-  - 'elementComplete' : appelle \_elementComplete()
-  - 'editItem' : appelle \_editItem()
-  - 'editItemDone' : appelle \_editItemDone()
+  - 'elementComplete' : appelle [_elementComplete()](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--_elementcompleteid-completed)
+  - 'editItem' : appelle [_editItem()](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--_edititemid-title)
+  - 'editItemDone' : appelle [_editItemDone()](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--_edititemdoneid-title)
 
 > - Arguments
 >   - viewCmd:
