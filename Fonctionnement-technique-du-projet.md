@@ -21,6 +21,15 @@
   - [remove](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--removeid-callback)
   - [drop](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--removeid-callback)
 
+- [ model.js](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#modeljs)
+  - [Model](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--modelstorage)
+  - [create](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--createtitle-callback)
+  - [read](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--readquery-callback)
+  - [update](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--updateid-data-callback)
+  - [remove](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--removeid-callback-1)
+  - [removeAll](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--removeallcallback)
+  - [getCount](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--getcountcallback)
+
 ## helper.js
 
 Fichier contenant des aides utilisées a travers toute l'application
