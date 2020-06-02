@@ -25,10 +25,8 @@ cliquer sur '_All_'
 
 ## Modifier un todo
 
-Double cliquer sur le todo que vous voulez modifier.
-
-Pour accepter la modification appuyer sur la touche _enter_
-
+Double cliquer sur le todo que vous voulez modifier./s
+Pour accepter la modification appuyer sur la touche _enter_/s
 Pour annuler la modification appuyer sur la touche _esc_
 [[images/edit.png]]
 
