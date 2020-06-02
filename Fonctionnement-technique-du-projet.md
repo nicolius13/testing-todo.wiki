@@ -38,6 +38,20 @@
   - [itemCounter](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--itemcounteractivetodos)
   - [clearCompletedButton](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--clearcompletedbuttoncompletedtodos)
 
+- [ view.js](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#viewjs)
+  - [View](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--viewtemplate)
+  - [render](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--renderviewcmd-parameter)
+  - [_removeItem](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--_removeitemid)
+  - [_clearCompletedButton](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--_clearcompletedbuttoncompletedcount-visible)
+  - [_setFilter](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--_setfiltercurrentpage)
+  - [_elementComplete](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--_elementcompleteid-completed)
+  - [_editItem](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--_edititemid-title)
+  - [_editItemDone](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--_edititemdoneid-title)
+  - [bind](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--bindevent-handler)
+  - [_itemId](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--_itemidelement)
+  - [_bindItemEditDone](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--_binditemeditdonehandler)
+  - [_bindItemEditCancel](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--_binditemeditcancelhandler)
+
 ## helper.js
 
 Fichier contenant des aides utilisées a travers toute l'application
