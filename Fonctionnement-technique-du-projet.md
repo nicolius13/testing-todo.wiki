@@ -279,3 +279,38 @@ Retourne le nombre de todos
 >   - callback:
 >     - Fonction à lancer lorsque l'on a reçu le nombre de todo
 >     - type : Function
+
+## template.js
+
+Fichier définisant le template utilisé lors de l'affichage
+
+### - Template()
+
+Définit le template d'affichage par défaut des todos
+
+### - show(data)
+
+Crée un élément HTML <li> et le retourne pour le placer dans l'application. Utilise les clés de _data_ pour remplacer les valeurs voulue dnas le template de base
+
+> - Arguments
+>   - data:
+>     - Objet contenant les clés permettant de créer l'élément
+>     - type : Object
+
+### - itemCounter(activeTodos)
+
+Retourne un compteur de combien de todos il reste à achever
+
+> - Arguments
+>   - activeTodos:
+>     - Nombre de todos actifs
+>     - type : Number
+
+### - clearCompletedButton(completedTodos)
+
+retourne la mise à jour du text dans le bouton '_Clear completed_'
+
+> - Arguments
+>   - completedTodos:
+>     - Nombre de todos actifs
+>     - type : Number
