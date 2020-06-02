@@ -348,7 +348,7 @@ retourne la mise à jour du text dans le bouton '_Clear completed_'
 
 ## view.js
 
-Fichier gérant l'affichage du DOM. Il y a 2 point d'entré bind() et render(), qui, respectivement vont gérer les événements et le rendu de l'application
+Fichier gérant l'affichage du DOM. Il y a 2 point d'entré [bind()](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--bindevent-handler) et [render()](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--renderviewcmd-parameter), qui, respectivement vont gérer les événements et le rendu de l'application
 
 ### - View(template)
 
