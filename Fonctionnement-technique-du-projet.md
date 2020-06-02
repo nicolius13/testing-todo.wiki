@@ -9,6 +9,7 @@
   - [\$parent](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--parentelement-tagname)
 
 - [app.js](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#appjs)
+
   - [Todo](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--todoname)
   - [setView](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#setview)
 
@@ -143,7 +144,7 @@ Trouve un objet dans la 'DB'
 
 > - Arguments
 >   - query:
->     - La requète a comparer
+>     - La requète à comparer
 >     - type : Object
 >   - callback:
 >     - Fonction à lancer quand la recherche est finie
@@ -192,4 +193,89 @@ Supprime la 'DB' entière
 > - Arguments
 >   - callback:
 >     - Fonction à lancer quand la suppression est finie
+>     - type : Function
+
+## model.js
+
+Fichier initiant le model servant à gérer la 'DB'
+
+### - Model(storage)
+
+Initie un nouveau model et lie la 'DB'
+
+> - Arguments
+>   - storage:
+>     - Référence au stockage coté client
+>     - type : Object
+
+### - create(title, callback)
+
+Crée un nouveau model todo
+
+> - Arguments
+>   - title:
+>     - Titre du todo
+>     - type : String
+>   - callback:
+>     - Fonction à lancer quand la création est finie
+>     - type : Function
+
+### - read(query, callback)
+
+Cherche et retourne un model dans la 'DB'.
+
+- Si le _query_ est une String : cherche par Id
+- Si le _query_ est un Object : compare pour trouver l'objet
+
+> - Arguments
+>   - query:
+>     - Requète à trouver/comparer
+>     - type : String | Object
+>   - callback:
+>     - Fonction à lancer quand la recherche est finie
+>     - type : Function
+
+### - update(id, data, callback)
+
+Met à jour le model ayant l'_id_ avec les _data_ données
+
+> - Arguments
+>   - id:
+>     - Id de l'objet à mettre à jour
+>     - type : String
+>   - data:
+>     - Data mis à jour
+>     - type : Object
+>   - callback:
+>     - Fonction à lancer quand la mise à jour est finie
+>     - type : Function
+
+### - remove(id, callback)
+
+Supprime le model ayant l'_id_ de la 'DB'
+
+> - Arguments
+>   - id:
+>     - Id de l'objet à supprimer
+>     - type : String
+>   - callback:
+>     - Fonction à lancer quand la suppression est finie
+>     - type : Function
+
+### - removeAll(callback)
+
+Supprime tous de la 'DB'
+
+> - Arguments
+>   - callback:
+>     - Fonction à lancer quand la suppression est finie
+>     - type : Function
+
+### - getCount(callback)
+
+Retourne le nombre de todos
+
+> - Arguments
+>   - callback:
+>     - Fonction à lancer lorsque l'on a reçu le nombre de todo
 >     - type : Function
