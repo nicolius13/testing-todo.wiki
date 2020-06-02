@@ -30,6 +30,12 @@
   - [removeAll](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--removeallcallback)
   - [getCount](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--getcountcallback)
 
+- [ template.js](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#templatejs)
+  - [Template](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--template)
+  - [show](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--showdata)
+  - [itemCounter](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--itemcounteractivetodos)
+  - [clearCompletedButton](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--clearcompletedbuttoncompletedtodos)
+
 ## helper.js
 
 Fichier contenant des aides utilisées a travers toute l'application
