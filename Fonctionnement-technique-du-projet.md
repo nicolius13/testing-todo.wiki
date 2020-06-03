@@ -54,7 +54,7 @@
 
 ## helper.js
 
-Fichier contenant des aides utilisées a travers toute l'application
+Fichier contenant des aides utilisées à travers toute l'application
 
 ### - qs(selector, scope)
 
@@ -90,32 +90,32 @@ Utilise _addEventListener_
 >     - Element auquel l'évenement est attaché
 >     - type : Element
 >   - type:
->     - Type d'évenement
+>     - Type d’événement
 >     - type : String
 >   - callback:
->     - Function a appeler lors de l'évenement
+>     - Fonction a appeler lors de l’événement
 >     - type : Function
 >   - useCapture:
->     - Indique si l'événement de ce type sera distribuéa au listener enregistré avant d'être envoyéa à toute EventTarget
+>     - Indique si l'événement de ce type sera distribué au listener enregistré avant d'être envoyé à toute EventTarget
 >     - type : Boolean
 
 ### - \$delegate(target, selector, type, handler)
 
-Ajoute un écouteur d'évenement de _type_ à toutes les _target_ qui lance _handler_.
+Ajoute un écouteur d’événement de _type_ à toutes les _target_ qui lance _handler_.
 Utilise _addEventListener_
 
 > - Arguments
 >   - target:
->     - Element auquel l'event est attaché
+>     - Élément auquel l’événement est attaché
 >     - type : Element
 >   - selector:
->     - Selecteur CSS de l'élément ciblé
+>     - Sélecteur CSS de l'élément ciblé
 >     - type : String
 >   - type:
->     - Type d'évenement
+>     - Type d’événement
 >     - type : String
 >   - handler:
->     - Function a appeler lors de l'évenement
+>     - Fonction a appeler lors de l’événement
 >     - type : Function
 
 ### - \$parent(element, tagName)
@@ -124,10 +124,10 @@ Retourne le parent de l'_element_ avec le _tagName_ donné
 
 > - Arguments
 >   - element:
->     - Element du quel on cherche le parent
+>     - Élément du quel on cherche le parent
 >     - type : Element
 >   - tagName:
->     - tag de l'élement recherché
+>     - tag de l’élément recherché
 >     - type : String
 
 ## app.js
@@ -163,7 +163,7 @@ Crée un nouveau stockage si il n'y en a pas d'existant
 
 > - Arguments
 >   - name:
->     - Nom de la DB utilisé
+>     - Nom de la 'DB' utilisé
 >     - type : String
 >   - callback:
 >     - Fonction à lancer lorsque la création du stockage est finie
@@ -175,7 +175,7 @@ Trouve un objet dans la 'DB'
 
 > - Arguments
 >   - query:
->     - La requète à comparer
+>     - La requête à comparer
 >     - type : Object
 >   - callback:
 >     - Fonction à lancer quand la recherche est finie
@@ -228,11 +228,11 @@ Supprime la 'DB' entière
 
 ## model.js
 
-Fichier initiant le model servant à gérer la 'DB'
+Fichier initiant le modèle servant à gérer la 'DB'
 
 ### - Model(storage)
 
-Initie un nouveau model et lie la 'DB'
+Initie un nouveau modèle et lie la 'DB'
 
 > - Arguments
 >   - storage:
@@ -241,7 +241,7 @@ Initie un nouveau model et lie la 'DB'
 
 ### - create(title, callback)
 
-Crée un nouveau model todo
+Crée un nouveau modèle todo
 
 > - Arguments
 >   - title:
@@ -253,14 +253,14 @@ Crée un nouveau model todo
 
 ### - read(query, callback)
 
-Cherche et retourne un model dans la 'DB'.
+Cherche et retourne un modèle dans la 'DB'.
 
 - Si le _query_ est une String : cherche par Id
-- Si le _query_ est un Object : compare pour trouver l'objet
+- Si le _query_ est un Objet : compare pour trouver l'objet
 
 > - Arguments
 >   - query:
->     - Requète à trouver/comparer
+>     - Requête à trouver/comparer
 >     - type : String | Object
 >   - callback:
 >     - Fonction à lancer quand la recherche est finie
@@ -268,7 +268,7 @@ Cherche et retourne un model dans la 'DB'.
 
 ### - update(id, data, callback)
 
-Met à jour le model ayant l'_id_ avec les _data_ données
+Met à jour le modèle ayant l'_id_ avec les _data_ données
 
 > - Arguments
 >   - id:
@@ -283,7 +283,7 @@ Met à jour le model ayant l'_id_ avec les _data_ données
 
 ### - remove(id, callback)
 
-Supprime le model ayant l'_id_ de la 'DB'
+Supprime le modèle ayant l'_id_ de la 'DB'
 
 > - Arguments
 >   - id:
@@ -313,7 +313,7 @@ Retourne le nombre de todos
 
 ## template.js
 
-Fichier définisant le template utilisé lors de l'affichage
+Fichier définissant le template utilisé lors de l'affichage
 
 ### - Template()
 
@@ -321,7 +321,7 @@ Définit le template d'affichage par défaut des todos
 
 ### - show(data)
 
-Crée un élément HTML `<li>` et le retourne pour le placer dans l'application. Utilise les clés de _data_ pour remplacer les valeurs voulue dnas le template de base
+Crée un élément HTML `<li>` et le retourne pour le placer dans l'application. Utilise les clés de _data_ pour remplacer les valeurs voulue dans le template de base
 
 > - Arguments
 >   - data:
@@ -339,7 +339,7 @@ Retourne un compteur de combien de todos il reste à achever
 
 ### - clearCompletedButton(completedTodos)
 
-retourne la mise à jour du text dans le bouton '_Clear completed_'
+retourne la mise à jour du texte dans le bouton '_Clear completed_'
 
 > - Arguments
 >   - completedTodos:
@@ -395,11 +395,11 @@ Supprime l'élément du DOM ayant l'_id_
 
 ### - \_clearCompletedButton(completedCount, visible)
 
-Affiche ou cache le boouton '_Clear completed_'
+Affiche ou cache le bouton '_Clear completed_'
 
 > - Arguments
 >   - completedCount:
->     - Nombre de todos completés
+>     - Nombre de todos complétés
 >     - type : Number
 >   - completedCount:
 >     - Bouton visible ou pas
@@ -411,7 +411,7 @@ Filtre les todos en fonction de la _currentPage_
 
 > - Arguments
 >   - currentPage:
->     - Hash de la page afichée
+>     - Hash de la page affichée
 >     - type : String
 
 ### - \_elementComplete(id, completed)
@@ -428,7 +428,7 @@ Ajoute, ou supprime si présente, la classe _completed_ au todo ayant l'_id_
 
 ### - \_editItem(id, title)
 
-Ajoute un input pour permetre la mise à jour du todo ayant l'_id_
+Ajoute un input pour permettre la mise à jour du todo ayant l'_id_
 
 > - Arguments
 >   - id:
@@ -452,7 +452,7 @@ Supprime l'input de mise à jour du todo ayant l'_id_
 
 ### - bind(event, handler)
 
-Point d'entré permetant l'attachemant d'écouteurs d'événement
+Point d'entré permettant l’attachement d'écouteurs d'événement
 
 - _event_
   - 'newTodo'
