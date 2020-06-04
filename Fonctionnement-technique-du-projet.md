@@ -33,6 +33,7 @@
   - [getCount](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--getcountcallback)
 
 - [ template.js](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#templatejs)
+
   - [Template](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--template)
   - [show](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--showdata)
   - [itemCounter](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--itemcounteractivetodos)
@@ -41,16 +42,16 @@
 - [ view.js](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#viewjs)
   - [View](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--viewtemplate)
   - [render](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--renderviewcmd-parameter)
-  - [_removeItem](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--_removeitemid)
-  - [_clearCompletedButton](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--_clearcompletedbuttoncompletedcount-visible)
-  - [_setFilter](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--_setfiltercurrentpage)
-  - [_elementComplete](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--_elementcompleteid-completed)
-  - [_editItem](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--_edititemid-title)
-  - [_editItemDone](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--_edititemdoneid-title)
+  - [\_removeItem](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--_removeitemid)
+  - [\_clearCompletedButton](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--_clearcompletedbuttoncompletedcount-visible)
+  - [\_setFilter](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--_setfiltercurrentpage)
+  - [\_elementComplete](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--_elementcompleteid-completed)
+  - [\_editItem](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--_edititemid-title)
+  - [\_editItemDone](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--_edititemdoneid-title)
   - [bind](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--bindevent-handler)
-  - [_itemId](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--_itemidelement)
-  - [_bindItemEditDone](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--_binditemeditdonehandler)
-  - [_bindItemEditCancel](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--_binditemeditcancelhandler)
+  - [\_itemId](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--_itemidelement)
+  - [\_bindItemEditDone](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--_binditemeditdonehandler)
+  - [\_bindItemEditCancel](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--_binditemeditcancelhandler)
 
 ## helper.js
 
@@ -365,16 +366,16 @@ Point d'entré permettant le rendu de l'application
 
 - _viewCmd_ :
   - 'showEntries' : appelle [template.show()](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--showdata)
-  - 'removeItem' : appelle [_removeItem()](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--_removeitemid)
+  - 'removeItem' : appelle [\_removeItem()](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--_removeitemid)
   - 'updateElementCount' : appelle [template.itemCounter()](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--itemcounteractivetodos)
-  - 'clearCompletedButton' : appelle [_clearCompletedButton()](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--_clearcompletedbuttoncompletedcount-visible)
+  - 'clearCompletedButton' : appelle [\_clearCompletedButton()](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--_clearcompletedbuttoncompletedcount-visible)
   - 'contentBlockVisibility' : affiche ou rend invisible le footer de la todo list
   - 'toggleAll' : complete tous les todos
-  - 'setFilter' : appelle [_setFilter()](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--_setfiltercurrentpage)
+  - 'setFilter' : appelle [\_setFilter()](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--_setfiltercurrentpage)
   - 'clearNewTodo' : enlève le texte dans l'input après l'ajout d'un todo
-  - 'elementComplete' : appelle [_elementComplete()](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--_elementcompleteid-completed)
-  - 'editItem' : appelle [_editItem()](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--_edititemid-title)
-  - 'editItemDone' : appelle [_editItemDone()](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--_edititemdoneid-title)
+  - 'elementComplete' : appelle [\_elementComplete()](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--_elementcompleteid-completed)
+  - 'editItem' : appelle [\_editItem()](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--_edititemid-title)
+  - 'editItemDone' : appelle [\_editItemDone()](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--_edititemdoneid-title)
 
 > - Arguments
 >   - viewCmd:
@@ -498,3 +499,138 @@ Définit l'_handler_ après l'annulation d'édition d'un todo
 >   - handler:
 >     - Fonction gérant l'annulation d'édition de todos
 >     - type : Function
+
+## controller.js
+
+Fichier faisant le lien entre le modèle et la view
+
+### - Controller(model, view)
+
+initialise le controller actant comme contole entre _model_ et _view_
+
+> - Arguments
+>   - model:
+>     - Référence au modèle
+>     - type : Object
+>   - view:
+>     - Référence à la view
+>     - type : Object
+
+### - setView(locationHash)
+
+charge et initialise la view
+
+> - Arguments
+>   - locationHash:
+>     - Hash de la page
+>     - type : String
+
+### - showAll()
+
+Cherche tous les todos et les affiches dans la todo list
+
+### - showActive()
+
+Cherche tous les todos actif et les affiches
+
+### - showCompleted()
+
+Cherche tous les todos completés et les affiches
+
+### - addItem(title)
+
+Crée un todo et l'affiche
+
+> - Arguments
+>   - title:
+>     - Titre du todo
+>     - type : String
+
+### - editItem(id)
+
+Démarre l'editiion du todo ayant l'_id_
+
+> - Arguments
+>   - id:
+>     - Id du todo ciblé
+>     - type : String
+
+### - editItemSave(id, title)
+
+Termine l'edition d'un todo ayant l'_id_ avec succès
+
+> - Arguments
+>   - id:
+>     - Id du todo ciblé
+>     - type : String
+>   - title:
+>     - Titre modifié du todo
+>     - type : String
+
+### - editItemCancel(id)
+
+Annule l'édition du todo ayant l'_id_
+
+> - Arguments
+>   - id:
+>     - Id du todo ciblé
+>     - type : String
+
+### - removeItem(id)
+
+Supprime le todo ayant l'_id_ du DOM et de la 'DB'
+
+> - Arguments
+>   - id:
+>     - Id du todo ciblé
+>     - type : String
+
+### - removeCompletedItems()
+
+Supprime les todo complétés du DOM et de la 'DB'
+
+### - toggleComplete(id, completed, silent)
+
+Met à jour le statut de completion (_completed_) du todo ayant l'_id_
+
+> - Arguments
+>   - id:
+>     - Id du todo ciblé
+>     - type : String
+>   - completed:
+>     - Todo complété ou non
+>     - type : Boolean
+>   - silent:
+>     - Empeche le re-filtrage du todo
+>     - type : Boolean | Undefined
+
+### - toggleAll(completed)
+
+Met à jour le statut de completion (_completed_) de tous les todos
+
+> - Arguments
+>   - completed:
+>     - Todo complété ou non
+>     - type : Boolean
+
+### - \_updateCount()
+
+met à jour les éléments qui changent dépendant des todos restants
+
+### - \_filter(force)
+
+Filtre les todos en fonction de la route active (hash)
+
+> - Arguments
+>   - force:
+>     - Force les todos a être re-affiché (lors d'un ajout de todo)
+>     - type : Boolean | Undefined
+
+### - \_updateFilterState(currentPage)
+
+Met à jour la route active (clé _\_activeRoute_ de l'objet _controller_) par rapport à la _currentPage_ permettant le filtrage
+
+> - Arguments
+>   - currentPage:
+>     - Hash de la page affichée
+>     - type : String
