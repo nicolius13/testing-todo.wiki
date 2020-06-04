@@ -6,7 +6,7 @@
 - [ Filtrer les todos](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-du-projet#filtrer-les-todos)
 - [ Modifier un todo](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-du-projet#modifier-un-todo)
 - [ Supprimer un todo](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-du-projet#supprimer-un-todo)
-- [ Supprimer tout les todos complétés](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-du-projet#supprimer-tous-les-todos-compl%C3%A9t%C3%A9s)
+- [ Supprimer tout les todos complétés](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-du-projet#supprimer-tout-les-todos-compl%C3%A9t%C3%A9s)
 
 ## Ajouter un todo
 
