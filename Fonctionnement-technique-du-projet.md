@@ -40,6 +40,7 @@
   - [clearCompletedButton](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--clearcompletedbuttoncompletedtodos)
 
 - [ view.js](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#viewjs)
+
   - [View](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--viewtemplate)
   - [render](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--renderviewcmd-parameter)
   - [\_removeItem](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--_removeitemid)
@@ -67,10 +68,10 @@
   - [removeCompletedItems](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--removecompleteditems)
   - [toggleComplete](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--togglecompleteid-completed-silent)
   - [toggleAll](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--toggleallcompleted)
-  - [_updateCount](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--_updatecount)
-  - [_updateCount](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--_filterforce)
-  - [_filter](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--_filterforce)
-  - [_updateFilterState](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--_updatefilterstatecurrentpage)
+  - [\_updateCount](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--_updatecount)
+  - [\_updateCount](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--_filterforce)
+  - [\_filter](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--_filterforce)
+  - [\_updateFilterState](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--_updatefilterstatecurrentpage)
 
 ## helper.js
 
@@ -171,7 +172,7 @@ Initie une nouvelle todo list ayant comme nom _name_. Initie :
 
 ### setView()
 
-Appel la fonction controller.setView()
+Appel la fonction [controller.setView()](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--setviewlocationhash)
 
 ## store.js
 
