@@ -91,7 +91,7 @@ Retourne un élément sélectionné par son sélecteur CSS (_selector_)
 
 ### - qsa(selector, scope)
 
-Retourne tous les éléments sélectionnés par leurs sélecteurs CSS (_selector_)
+Retourne tout les éléments sélectionnés par leurs sélecteurs CSS (_selector_)
 
 > - Arguments:
 >   - selector:
@@ -204,7 +204,7 @@ Trouve un objet dans la 'DB'
 
 ### - findAll(callback)
 
-Trouve tous les objets dans la 'DB'
+Trouve tout les objets dans la 'DB'
 
 > - Arguments
 >   - callback:
@@ -390,7 +390,7 @@ Point d'entré permettant le rendu de l'application
   - 'updateElementCount' : appelle [template.itemCounter()](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--itemcounteractivetodos)
   - 'clearCompletedButton' : appelle [\_clearCompletedButton()](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--_clearcompletedbuttoncompletedcount-visible)
   - 'contentBlockVisibility' : affiche ou rend invisible le footer de la todo list
-  - 'toggleAll' : complete tous les todos
+  - 'toggleAll' : complete tout les todos
   - 'setFilter' : appelle [\_setFilter()](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--_setfiltercurrentpage)
   - 'clearNewTodo' : enlève le texte dans l'input après l'ajout d'un todo
   - 'elementComplete' : appelle [\_elementComplete()](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--_elementcompleteid-completed)
@@ -547,15 +547,15 @@ charge et initialise la view
 
 ### - showAll()
 
-Cherche tous les todos et les affiches dans la todo list
+Cherche tout les todos et les affiches dans la todo list
 
 ### - showActive()
 
-Cherche tous les todos actif et les affiches
+Cherche tout les todos actif et les affiches
 
 ### - showCompleted()
 
-Cherche tous les todos complétés et les affiches
+Cherche tout les todos complétés et les affiches
 
 ### - addItem(title)
 
@@ -626,7 +626,7 @@ Met à jour le statut de complétion (_completed_) du todo ayant l'_id_
 
 ### - toggleAll(completed)
 
-Met à jour le statut de complétion (_completed_) de tous les todos
+Met à jour le statut de complétion (_completed_) de tout les todos
 
 > - Arguments
 >   - completed:
