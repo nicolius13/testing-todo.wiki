@@ -53,6 +53,25 @@
   - [\_bindItemEditDone](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--_binditemeditdonehandler)
   - [\_bindItemEditCancel](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--_binditemeditcancelhandler)
 
+- [ controller.js](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#controllerjs)
+  - [Controller](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--controllermodel-view)
+  - [setView](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--setviewlocationhash)
+  - [showAll](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--showall)
+  - [showActive](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--showactive)
+  - [showCompleted](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--showcompleted)
+  - [addItem](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--additemtitle)
+  - [editItem](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--edititemid)
+  - [editItemSave](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--edititemsaveid-title)
+  - [editItemCancel](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--edititemcancelid)
+  - [removeItem](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--removeitemid)
+  - [removeCompletedItems](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--removecompleteditems)
+  - [toggleComplete](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--togglecompleteid-completed-silent)
+  - [toggleAll](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--toggleallcompleted)
+  - [_updateCount](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--_updatecount)
+  - [_updateCount](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--_filterforce)
+  - [_filter](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--_filterforce)
+  - [_updateFilterState](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--_updatefilterstatecurrentpage)
+
 ## helper.js
 
 Fichier contenant des aides utilisées à travers toute l'application
@@ -467,7 +486,7 @@ Point d'entré permettant l’attachement d'écouteurs d'événement
 
 > - Arguments
 >   - event:
->     - Evenement sélectionné
+>     - Evénement sélectionné
 >     - type : String
 >   - handler:
 >     - Fonction gérant l'événement
@@ -479,7 +498,7 @@ Retourne l'id de l'_element_
 
 > - Arguments
 >   - element:
->     - Element ciblé
+>     - Élément ciblé
 >     - type : Element
 
 ### - \_bindItemEditDone(handler)
@@ -506,7 +525,7 @@ Fichier faisant le lien entre le modèle et la view
 
 ### - Controller(model, view)
 
-initialise le controller actant comme contole entre _model_ et _view_
+initialise le _controller_ actant comme contrôle entre _model_ et _view_
 
 > - Arguments
 >   - model:
@@ -535,7 +554,7 @@ Cherche tous les todos actif et les affiches
 
 ### - showCompleted()
 
-Cherche tous les todos completés et les affiches
+Cherche tous les todos complétés et les affiches
 
 ### - addItem(title)
 
@@ -548,7 +567,7 @@ Crée un todo et l'affiche
 
 ### - editItem(id)
 
-Démarre l'editiion du todo ayant l'_id_
+Démarre l'édition du todo ayant l'_id_
 
 > - Arguments
 >   - id:
@@ -557,7 +576,7 @@ Démarre l'editiion du todo ayant l'_id_
 
 ### - editItemSave(id, title)
 
-Termine l'edition d'un todo ayant l'_id_ avec succès
+Termine l’édition d'un todo ayant l'_id_ avec succès
 
 > - Arguments
 >   - id:
@@ -591,7 +610,7 @@ Supprime les todo complétés du DOM et de la 'DB'
 
 ### - toggleComplete(id, completed, silent)
 
-Met à jour le statut de completion (_completed_) du todo ayant l'_id_
+Met à jour le statut de complétion (_completed_) du todo ayant l'_id_
 
 > - Arguments
 >   - id:
@@ -601,12 +620,12 @@ Met à jour le statut de completion (_completed_) du todo ayant l'_id_
 >     - Todo complété ou non
 >     - type : Boolean
 >   - silent:
->     - Empeche le re-filtrage du todo
+>     - Empêche le re-filtrage du todo
 >     - type : Boolean | Undefined
 
 ### - toggleAll(completed)
 
-Met à jour le statut de completion (_completed_) de tous les todos
+Met à jour le statut de complétion (_completed_) de tous les todos
 
 > - Arguments
 >   - completed:
