@@ -316,7 +316,7 @@ Supprime le modèle ayant l'_id_ de la 'DB'
 
 ### - removeAll(callback)
 
-Supprime tous de la 'DB'
+Supprime tout de la 'DB'
 
 > - Arguments
 >   - callback:

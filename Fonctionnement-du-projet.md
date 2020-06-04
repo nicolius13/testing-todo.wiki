@@ -2,7 +2,7 @@
 
 - [Ajouter un todo](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-du-projet#ajouter-un-todo)
 - [Compléter un todo](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-du-projet#compl%C3%A9ter-un-todo)
-- [ Compléter tout les todos](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-du-projet#compl%C3%A9ter-tous-les-todos)
+- [ Compléter tout les todos](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-du-projet#compl%C3%A9ter-tout-les-todos)
 - [ Filtrer les todos](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-du-projet#filtrer-les-todos)
 - [ Modifier un todo](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-du-projet#modifier-un-todo)
 - [ Supprimer un todo](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-du-projet#supprimer-un-todo)
