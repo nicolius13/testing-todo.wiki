@@ -10,12 +10,12 @@
   - [\$delegate](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--delegatetarget-selector-type-handler)
   - [\$parent](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--parentelement-tagname)
 
-- [app.js](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#appjs)
+- #### [app.js](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#appjs)
 
   - [Todo](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--todoname)
   - [setView](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#setview)
 
-- [ store.js](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#storejs)
+- #### [ store.js](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#storejs)
 
   - [Store](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--storename-callback)
   - [find](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--findquery-callback)
@@ -24,7 +24,7 @@
   - [remove](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--removeid-callback)
   - [drop](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--removeid-callback)
 
-- [ model.js](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#modeljs)
+- #### [ model.js](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#modeljs)
 
   - [Model](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--modelstorage)
   - [create](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--createtitle-callback)
@@ -34,14 +34,14 @@
   - [removeAll](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--removeallcallback)
   - [getCount](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--getcountcallback)
 
-- [ template.js](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#templatejs)
+- #### [ template.js](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#templatejs)
 
   - [Template](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--template)
   - [show](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--showdata)
   - [itemCounter](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--itemcounteractivetodos)
   - [clearCompletedButton](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--clearcompletedbuttoncompletedtodos)
 
-- [ view.js](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#viewjs)
+- #### [ view.js](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#viewjs)
 
   - [View](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--viewtemplate)
   - [render](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--renderviewcmd-parameter)
@@ -56,7 +56,8 @@
   - [\_bindItemEditDone](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--_binditemeditdonehandler)
   - [\_bindItemEditCancel](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--_binditemeditcancelhandler)
 
-- [ controller.js](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#controllerjs)
+- #### [ controller.js](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#controllerjs)
+
   - [Controller](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--controllermodel-view)
   - [setView](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--setviewlocationhash)
   - [showAll](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--showall)
