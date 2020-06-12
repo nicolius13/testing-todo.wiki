@@ -144,11 +144,6 @@ Initie un nouveau modèle et lie la 'DB'
 | --------- | ------ | --------------------------------- |
 | storage   | Object | Référence au stockage coté client |
 
-> - Arguments
->   - storage:
->     - Référence au stockage coté client
->     - type : Object
-
 ### - create(title, callback)
 
 Crée un nouveau modèle todo
@@ -217,28 +212,25 @@ Définit le template d'affichage par défaut des todos
 
 Crée un élément HTML `<li>` et le retourne pour le placer dans l'application. Utilise les clés de _data_ pour remplacer les valeurs voulue dans le template de base
 
-> - Arguments
->   - data:
->     - Objet contenant les clés permettant de créer l'élément
->     - type : Object
+| Arguments | Type   | Description                                            |
+| --------- | ------ | ------------------------------------------------------ |
+| data      | Object | Objet contenant les clés permettant de créer l'élément |
 
 ### - itemCounter(activeTodos)
 
 Retourne un compteur de combien de todos il reste à achever
 
-> - Arguments
->   - activeTodos:
->     - Nombre de todos actifs
->     - type : Number
+| Arguments   | Type   | Description            |
+| ----------- | ------ | ---------------------- |
+| activeTodos | Number | Nombre de todos actifs |
 
 ### - clearCompletedButton(completedTodos)
 
 retourne la mise à jour du texte dans le bouton '_Clear completed_'
 
-> - Arguments
->   - completedTodos:
->     - Nombre de todos actifs
->     - type : Number
+| Arguments      | Type   | Description               |
+| -------------- | ------ | ------------------------- |
+| completedTodos | Number | Nombre de todos complétés |
 
 ## view.js
 
@@ -248,10 +240,9 @@ Fichier gérant l'affichage du DOM. Il y a 2 point d'entré [bind()](https://git
 
 Crée une instance de view et lie le template
 
-> - Arguments
->   - template:
->     - Référence au template
->     - type : Object
+| Arguments | Type   | Description           |
+| --------- | ------ | --------------------- |
+| template  | Object | Référence au template |
 
 ### - render(viewCmd, parameter)
 
@@ -270,85 +261,69 @@ Point d'entré permettant le rendu de l'application
   - 'editItem' : appelle [\_editItem()](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--_edititemid-title)
   - 'editItemDone' : appelle [\_editItemDone()](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#--_edititemdoneid-title)
 
-> - Arguments
->   - viewCmd:
->     - Fonction à appeler
->     - type : String
->   - parameter:
->     - Paramètre à passer à la fonction appelée
->     - type : Object | String
+| Arguments | Type            | Description                              |
+| --------- | --------------- | ---------------------------------------- |
+| viewCmd   | String          | Fonction à appeler                       |
+| viewCmd   | Object / String | Paramètre à passer à la fonction appelée |
 
 ### - \_removeItem(id)
 
 Supprime l'élément du DOM ayant l'_id_
 
-> - Arguments
->   - id:
->     - Id de l'élément à supprimer
->     - type : String
+| Arguments | Type   | Description                 |
+| --------- | ------ | --------------------------- |
+| id        | String | Id de l'élément à supprimer |
 
 ### - \_clearCompletedButton(completedCount, visible)
 
 Affiche ou cache le bouton '_Clear completed_'
 
-> - Arguments
->   - completedCount:
->     - Nombre de todos complétés
->     - type : Number
->   - completedCount:
->     - Bouton visible ou pas
->     - type : Boolean
+| Arguments      | Type    | Description               |
+| -------------- | ------- | ------------------------- |
+| completedCount | Number  | Nombre de todos complétés |
+| visible        | Boolean | Bouton visible ou pas     |
 
 ### - \_setFilter(currentPage)
 
 Filtre les todos en fonction de la _currentPage_
 
-> - Arguments
->   - currentPage:
->     - Hash de la page affichée
->     - type : String
+| Arguments   | Type   | Description              |
+| ----------- | ------ | ------------------------ |
+| currentPage | String | Hash de la page affichée |
 
 ### - \_elementComplete(id, completed)
 
 Ajoute, ou supprime si présente, la classe _completed_ au todo ayant l'_id_
 
-> - Arguments
->   - id:
->     - Id du todo ciblé
->     - type : String
->   - completed:
->     - Todo fini ou non
->     - type : Boolean
+| Arguments | Type    | Description      |
+| --------- | ------- | ---------------- |
+| id        | String  | Id du todo ciblé |
+| completed | Boolean | Todo fini ou non |
 
 ### - \_editItem(id, title)
 
 Ajoute un input pour permettre la mise à jour du todo ayant l'_id_
 
-> - Arguments
->   - id:
->     - Id du todo ciblé
->     - type : String
->   - title:
->     - Titre de base du todo avant modification
->     - type : String
+| Arguments | Type   | Description                      |
+| --------- | ------ | -------------------------------- |
+| id        | String | Id du todo ciblé                 |
+| title     | String | Titre du todo avant modification |
 
 ### - \_editItemDone(id, title)
 
 Supprime l'input de mise à jour du todo ayant l'_id_
 
-> - Arguments
->   - id:
->     - Id du todo ciblé
->     - type : String
->   - title:
->     - Titre de base du todo après modification
->     - type : String
+| Arguments | Type   | Description                      |
+| --------- | ------ | -------------------------------- |
+| id        | String | Id du todo ciblé                 |
+| title     | String | Titre du todo après modification |
 
 ### - bind(event, handler)
 
 Point d'entré permettant l’attachement d'écouteurs d'événement
 
 - _event_
+
   - 'newTodo'
   - 'removeCompleted'
   - 'toggleAll'
@@ -358,40 +333,34 @@ Point d'entré permettant l’attachement d'écouteurs d'événement
   - 'itemEditDone'
   - 'itemEditCancel'
 
-> - Arguments
->   - event:
->     - Evénement sélectionné
->     - type : String
->   - handler:
->     - Fonction gérant l'événement
->     - type : Function
+  | Arguments | Type     | Description                 |
+  | --------- | -------- | --------------------------- |
+  | event     | String   | Evénement sélectionné       |
+  | handler   | Function | Fonction gérant l'événement |
 
 ### - \_itemId(element)
 
 Retourne l'id de l'_element_
 
-> - Arguments
->   - element:
->     - Élément ciblé
->     - type : Element
+| Arguments | Type    | Description           |
+| --------- | ------- | --------------------- |
+| element   | Element | Evénement sélectionné |
 
 ### - \_bindItemEditDone(handler)
 
 Définit l'_handler_ après l'édition d'un todo
 
-> - Arguments
->   - handler:
->     - Fonction gérant la fin d'édition de todos
->     - type : Function
+| Arguments | Type     | Description                               |
+| --------- | -------- | ----------------------------------------- |
+| handler   | Function | Fonction gérant la fin d'édition de todos |
 
 ### - \_bindItemEditCancel(handler)
 
 Définit l'_handler_ après l'annulation d'édition d'un todo
 
-> - Arguments
->   - handler:
->     - Fonction gérant l'annulation d'édition de todos
->     - type : Function
+| Arguments | Type     | Description                                     |
+| --------- | -------- | ----------------------------------------------- |
+| handler   | Function | Fonction gérant l'annulation d'édition de todos |
 
 ## controller.js
 
@@ -401,22 +370,18 @@ Fichier faisant le lien entre le modèle et la view
 
 initialise le _controller_ actant comme contrôle entre _model_ et _view_
 
-> - Arguments
->   - model:
->     - Référence au modèle
->     - type : Object
->   - view:
->     - Référence à la view
->     - type : Object
+| Arguments | Type   | Description         |
+| --------- | ------ | ------------------- |
+| model     | Object | Référence au modèle |
+| view      | Object | Référence à la view |
 
 ### - setView(locationHash)
 
 charge et initialise la view
 
-> - Arguments
->   - locationHash:
->     - Hash de la page
->     - type : String
+| Arguments    | Type   | Description     |
+| ------------ | ------ | --------------- |
+| locationHash | String | Hash de la page |
 
 ### - showAll()
 
@@ -434,49 +399,42 @@ Cherche tout les todos complétés et les affiches
 
 Crée un todo et l'affiche
 
-> - Arguments
->   - title:
->     - Titre du todo
->     - type : String
+| Arguments | Type   | Description   |
+| --------- | ------ | ------------- |
+| title     | String | Titre du todo |
 
 ### - editItem(id)
 
 Démarre l'édition du todo ayant l'_id_
 
-> - Arguments
->   - id:
->     - Id du todo ciblé
->     - type : String
+| Arguments | Type   | Description      |
+| --------- | ------ | ---------------- |
+| id        | String | Id du todo ciblé |
 
 ### - editItemSave(id, title)
 
 Termine l’édition d'un todo ayant l'_id_ avec succès
 
-> - Arguments
->   - id:
->     - Id du todo ciblé
->     - type : String
->   - title:
->     - Titre modifié du todo
->     - type : String
+| Arguments | Type   | Description           |
+| --------- | ------ | --------------------- |
+| id        | String | Id du todo ciblé      |
+| title     | String | Titre modifié du todo |
 
 ### - editItemCancel(id)
 
 Annule l'édition du todo ayant l'_id_
 
-> - Arguments
->   - id:
->     - Id du todo ciblé
->     - type : String
+| Arguments | Type   | Description      |
+| --------- | ------ | ---------------- |
+| id        | String | Id du todo ciblé |
 
 ### - removeItem(id)
 
 Supprime le todo ayant l'_id_ du DOM et de la 'DB'
 
-> - Arguments
->   - id:
->     - Id du todo ciblé
->     - type : String
+| Arguments | Type   | Description      |
+| --------- | ------ | ---------------- |
+| id        | String | Id du todo ciblé |
 
 ### - removeCompletedItems()
 
@@ -486,25 +444,19 @@ Supprime les todo complétés du DOM et de la 'DB'
 
 Met à jour le statut de complétion (_completed_) du todo ayant l'_id_
 
-> - Arguments
->   - id:
->     - Id du todo ciblé
->     - type : String
->   - completed:
->     - Todo complété ou non
->     - type : Boolean
->   - silent:
->     - Empêche le re-filtrage du todo
->     - type : Boolean | Undefined
+| Arguments | Type                | Description                    |
+| --------- | ------------------- | ------------------------------ |
+| id        | String              | Id du todo ciblé               |
+| completed | Boolean             | Todo complété ou non           |
+| silent    | Boolean / Undefined | Empêche le re-filtrage du todo |
 
 ### - toggleAll(completed)
 
 Met à jour le statut de complétion (_completed_) de tout les todos
 
-> - Arguments
->   - completed:
->     - Todo complété ou non
->     - type : Boolean
+| Arguments | Type    | Description          |
+| --------- | ------- | -------------------- |
+| completed | Boolean | Todo complété ou non |
 
 ### - \_updateCount()
 
@@ -514,16 +466,14 @@ met à jour les éléments qui changent dépendant des todos restants
 
 Filtre les todos en fonction de la route active (hash)
 
-> - Arguments
->   - force:
->     - Force les todos a être re-affiché (lors d'un ajout de todo)
->     - type : Boolean | Undefined
+| Arguments | Type                | Description                                                 |
+| --------- | ------------------- | ----------------------------------------------------------- |
+| force     | Boolean / Undefined | Force les todos a être re-affiché (lors d'un ajout de todo) |
 
 ### - \_updateFilterState(currentPage)
 
 Met à jour la route active (clé _\_activeRoute_ de l'objet _controller_) par rapport à la _currentPage_ permettant le filtrage
 
-> - Arguments
->   - currentPage:
->     - Hash de la page affichée
->     - type : String
+| Arguments   | Type   | Description              |
+| ----------- | ------ | ------------------------ |
+| currentPage | String | Hash de la page affichée |
