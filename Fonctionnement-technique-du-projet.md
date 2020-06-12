@@ -333,10 +333,10 @@ Point d'entré permettant l’attachement d'écouteurs d'événement
   - 'itemEditDone'
   - 'itemEditCancel'
 
-  | Arguments | Type     | Description                 |
-  | --------- | -------- | --------------------------- |
-  | event     | String   | Evénement sélectionné       |
-  | handler   | Function | Fonction gérant l'événement |
+| Arguments | Type     | Description                 |
+| --------- | -------- | --------------------------- |
+| event     | String   | Evénement sélectionné       |
+| handler   | Function | Fonction gérant l'événement |
 
 ### - \_itemId(element)
 
