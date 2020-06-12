@@ -6,80 +6,52 @@ Fichier contenant des aides utilisées à travers toute l'application
 
 Retourne un élément sélectionné par son sélecteur CSS (_selector_)
 
-| Arguments |  Type  | Description                                 |
-| --------- | ---- | ------------------------------------------- |
+| Arguments | Type   | Description                                 |
+| --------- | ------ | ------------------------------------------- |
 | selector  | String | le sélecteur CSS de l'élément               |
 | scope     | String | Le scope de l'élément (document par défaut) |
-
-> - arguments:
->   - selector:
->     - le sélecteur CSS de l'élément
->     - type : String
->   - scope:
->     - Le scope de l'élément (document par défaut)
->     - type : String
 
 ### - qsa(selector, scope)
 
 Retourne tout les éléments sélectionnés par leurs sélecteurs CSS (_selector_)
 
-> - Arguments:
->   - selector:
->     - le sélecteur CSS des éléments
->     - type : String
->   - scope:
->     - Le scope de l'élément (document par défaut)
->     - type : String
+| Arguments | Type   | Description                                 |
+| --------- | ------ | ------------------------------------------- |
+| selector  | String | le sélecteur CSS des éléments               |
+| scope     | String | Le scope de l'élément (document par défaut) |
 
 ### - \$on(target, type, callback, useCapture)
 
 Ajoute un écouteur d'évenement de _type_ à _target_ qui lance _callback_.
 Utilise _addEventListener_
 
-> - Arguments
->   - target:
->     - Element auquel l'évenement est attaché
->     - type : Element
->   - type:
->     - Type d’événement
->     - type : String
->   - callback:
->     - Fonction a appeler lors de l’événement
->     - type : Function
->   - useCapture:
->     - Indique si l'événement de ce type sera distribué au listener enregistré avant d'être envoyé à toute EventTarget
->     - type : Boolean
+| Arguments  | Type     | Description                                                                                                     |
+| ---------- | -------- | --------------------------------------------------------------------------------------------------------------- |
+| target     | Element  | Element auquel l'évenement est attaché                                                                          |
+| type       | String   | Type d’événement                                                                                                |
+| callback   | Function | Fonction a appeler lors de l’événement                                                                          |
+| useCapture | Boolean  | Indique si l'événement de ce type sera distribué au listener enregistré avant d'être envoyé à toute EventTarget |
 
 ### - \$delegate(target, selector, type, handler)
 
 Ajoute un écouteur d’événement de _type_ à toutes les _target_ qui lance _handler_.
 Utilise _addEventListener_
 
-> - Arguments
->   - target:
->     - Élément auquel l’événement est attaché
->     - type : Element
->   - selector:
->     - Sélecteur CSS de l'élément ciblé
->     - type : String
->   - type:
->     - Type d’événement
->     - type : String
->   - handler:
->     - Fonction a appeler lors de l’événement
->     - type : Function
+| Arguments | Type     | Description                            |
+| --------- | -------- | -------------------------------------- |
+| target    | Element  | Element auquel l'évenement est attaché |
+| selector  | String   | Sélecteur CSS de l'élément ciblé       |
+| type      | String   | Type d’événement                       |
+| handler   | Function | Fonction a appeler lors de l’événement |
 
 ### - \$parent(element, tagName)
 
 Retourne le parent de l'_element_ avec le _tagName_ donné
 
-> - Arguments
->   - element:
->     - Élément du quel on cherche le parent
->     - type : Element
->   - tagName:
->     - tag de l’élément recherché
->     - type : String
+| Arguments | Type    | Description                          |
+| --------- | ------- | ------------------------------------ |
+| element   | Element | Élément du quel on cherche le parent |
+| tagName   | String  | tag de l’élément recherché           |
 
 ## app.js
 
@@ -95,10 +67,9 @@ Initie une nouvelle todo list ayant comme nom _name_. Initie :
 - view
 - controller
 
-> - Arguments
->   - name:
->     - Nom de la todo list
->     - type : String
+| Arguments | Type   | Description         |
+| --------- | ------ | ------------------- |
+| name      | String | Nom de la todo list |
 
 ### setView()
 
@@ -112,70 +83,54 @@ Fichier gérant la sauvegarde des todos
 
 Crée un nouveau stockage si il n'y en a pas d'existant
 
-> - Arguments
->   - name:
->     - Nom de la 'DB' utilisé
->     - type : String
->   - callback:
->     - Fonction à lancer lorsque la création du stockage est finie
->     - type : Function
+| Arguments | Type     | Description                                                 |
+| --------- | -------- | ----------------------------------------------------------- |
+| name      | String   | Nom de la 'DB' utilisé                                      |
+| callback  | Function | Fonction à lancer lorsque la création du stockage est finie |
 
 ### - find(query, callback)
 
 Trouve un objet dans la 'DB'
 
-> - Arguments
->   - query:
->     - La requête à comparer
->     - type : Object
->   - callback:
->     - Fonction à lancer quand la recherche est finie
->     - type : Function
+| Arguments | Type     | Description                                    |
+| --------- | -------- | ---------------------------------------------- |
+| query     | Object   | La requête à comparer                          |
+| callback  | Function | Fonction à lancer quand la recherche est finie |
 
 ### - findAll(callback)
 
 Trouve tout les objets dans la 'DB'
 
-> - Arguments
->   - callback:
->     - Fonction à lancer quand la recherche est finie
->     - type : Function
+| Arguments | Type     | Description                                    |
+| --------- | -------- | ---------------------------------------------- |
+| callback  | Function | Fonction à lancer quand la recherche est finie |
 
 ### - save(updateData, callback, id)
 
 Sauvegarde l'_updateData_ dans la 'DB', si non existant crée un nouvel objet. Sinon met à jour l'objet
 
-> - Arguments
->   - updateData:
->     - Data à sauvegarder
->     - type : Function
->   - callback:
->     - Fonction à lancer quand la sauvegarde est finie
->     - type : Function
->   - id:
->     - Id de l'objet à modifier
->     - type : String
+| Arguments  | Type     | Description                                     |
+| ---------- | -------- | ----------------------------------------------- |
+| updateData | Object   | Data à sauvegarder                              |
+| callback   | Function | Fonction à lancer quand la sauvegarde est finie |
+| id         | String   | Id de l'objet à modifier                        |
 
 ### - remove(id, callback)
 
 Supprime l'objet ayant l'_id_ de la 'DB'
 
-> - Arguments
->   - id:
->     - Id de l'objet à supprimer
->     - type : String
->   - callback:
->     - Fonction à lancer quand la suppression est finie
->     - type : Function
+| Arguments | Type     | Description                                      |
+| --------- | -------- | ------------------------------------------------ |
+| id        | String   | Id de l'objet à supprimer                        |
+| callback  | Function | Fonction à lancer quand la suppression est finie |
 
 ### - drop(callback)
 
 Supprime la 'DB' entière
 
-> - Arguments
->   - callback:
->     - Fonction à lancer quand la suppression est finie
->     - type : Function
+| Arguments | Type     | Description                                      |
+| --------- | -------- | ------------------------------------------------ |
+| callback  | Function | Fonction à lancer quand la suppression est finie |
 
 ## model.js
 
@@ -184,6 +139,10 @@ Fichier initiant le modèle servant à gérer la 'DB'
 ### - Model(storage)
 
 Initie un nouveau modèle et lie la 'DB'
+
+| Arguments | Type   | Description                       |
+| --------- | ------ | --------------------------------- |
+| storage   | Object | Référence au stockage coté client |
 
 > - Arguments
 >   - storage:
@@ -194,13 +153,10 @@ Initie un nouveau modèle et lie la 'DB'
 
 Crée un nouveau modèle todo
 
-> - Arguments
->   - title:
->     - Titre du todo
->     - type : String
->   - callback:
->     - Fonction à lancer quand la création est finie
->     - type : Function
+| Arguments | Type     | Description                                   |
+| --------- | -------- | --------------------------------------------- |
+| title     | String   | Titre du todo                                 |
+| callback  | Function | Fonction à lancer quand la création est finie |
 
 ### - read(query, callback)
 
@@ -209,58 +165,45 @@ Cherche et retourne un modèle dans la 'DB'.
 - Si le _query_ est une String : cherche par Id
 - Si le _query_ est un Objet : compare pour trouver l'objet
 
-> - Arguments
->   - query:
->     - Requête à trouver/comparer
->     - type : String | Object
->   - callback:
->     - Fonction à lancer quand la recherche est finie
->     - type : Function
+| Arguments | Type            | Description                                    |
+| --------- | --------------- | ---------------------------------------------- |
+| query     | String / Object | Requête à trouver/comparer                     |
+| callback  | Function        | Fonction à lancer quand la recherche est finie |
 
 ### - update(id, data, callback)
 
 Met à jour le modèle ayant l'_id_ avec les _data_ données
 
-> - Arguments
->   - id:
->     - Id de l'objet à mettre à jour
->     - type : String
->   - data:
->     - Data mis à jour
->     - type : Object
->   - callback:
->     - Fonction à lancer quand la mise à jour est finie
->     - type : Function
+| Arguments | Type     | Description                                      |
+| --------- | -------- | ------------------------------------------------ |
+| id        | String   | Id de l'objet à mettre à jour                    |
+| data      | Object   | Données mis à jour                               |
+| callback  | Function | Fonction à lancer quand la mise à jour est finie |
 
 ### - remove(id, callback)
 
 Supprime le modèle ayant l'_id_ de la 'DB'
 
-> - Arguments
->   - id:
->     - Id de l'objet à supprimer
->     - type : String
->   - callback:
->     - Fonction à lancer quand la suppression est finie
->     - type : Function
+| Arguments | Type     | Description                                      |
+| --------- | -------- | ------------------------------------------------ |
+| id        | String   | Id de l'objet à supprimer                        |
+| callback  | Function | Fonction à lancer quand la suppression est finie |
 
 ### - removeAll(callback)
 
 Supprime tout de la 'DB'
 
-> - Arguments
->   - callback:
->     - Fonction à lancer quand la suppression est finie
->     - type : Function
+| Arguments | Type     | Description                                      |
+| --------- | -------- | ------------------------------------------------ |
+| callback  | Function | Fonction à lancer quand la suppression est finie |
 
 ### - getCount(callback)
 
 Retourne le nombre de todos
 
-> - Arguments
->   - callback:
->     - Fonction à lancer lorsque l'on a reçu le nombre de todo
->     - type : Function
+| Arguments | Type     | Description                                             |
+| --------- | -------- | ------------------------------------------------------- |
+| callback  | Function | Fonction à lancer lorsque l'on a reçu le nombre de todo |
 
 ## template.js
 
