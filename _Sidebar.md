@@ -1,6 +1,6 @@
-1. [Fonctionnement du projet](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-du-projet)
+1. ### [Fonctionnement du projet](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-du-projet)
 
-2. [Fonctionnement technique du projet](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet)
+2. ### [Fonctionnement technique du projet](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet)
 
 - [ helper.js](https://github.com/nicolius13/testing-todo/wiki/Fonctionnement-technique-du-projet#helperjs)
 
