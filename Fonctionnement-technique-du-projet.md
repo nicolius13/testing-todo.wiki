@@ -7,7 +7,7 @@ Fichier contenant des aides utilisées à travers toute l'application
 Retourne un élément sélectionné par son sélecteur CSS (_selector_)
 
 | Arguments |  Type  | Description                                 |
-| --------- | :----: | ------------------------------------------- |
+| --------- | ---- | ------------------------------------------- |
 | selector  | String | le sélecteur CSS de l'élément               |
 | scope     | String | Le scope de l'élément (document par défaut) |
 
